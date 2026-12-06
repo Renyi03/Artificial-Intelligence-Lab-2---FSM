@@ -1,16 +1,25 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class NearestSafePoint : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public List<GameObject> safePoints;
 
-    // Update is called once per frame
-    void Update()
+    GameObject FindNearestSafePoint()
     {
-        
+        GameObject nearest = null;
+        float minDistance = Mathf.Infinity;
+
+        foreach (GameObject point in safePoints)
+        {
+            float d = Vector3.Distance(point.transform.position, transform.position);
+            if (d < minDistance)
+            {
+                minDistance = d;
+                nearest = point;
+            }
+        }
+
+        return nearest;
     }
 }
