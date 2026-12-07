@@ -5,6 +5,7 @@ using Unity.Behavior;
 public enum State
 {
 	Wander,
+	OpenDoor,
 	Robbery,
 	Hiding,
 	Hidden
