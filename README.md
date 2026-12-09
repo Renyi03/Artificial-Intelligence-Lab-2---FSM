@@ -3,6 +3,8 @@
 This repository is part of the **Artificial Intelligence course** at the  
 **CITM (Center for Imaging and Multimedia Technology), Universitat Politècnica de Catalunya (UPC).**
 
+Made by Clara Sanchez and Yin Ye
+
 ## Project Description
 A Unity project for the Artificial Intelligence course. A thief waits for a police officer to move away from a treasure, then plans a robbery: it picks up a key or a lockpick, opens a locked door, steals the treasure and hides in the nearest refuge.
 
