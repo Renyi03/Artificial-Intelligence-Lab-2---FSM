@@ -1845,7 +1845,7 @@ MonoBehaviour:
         BlackboardGroupReferences: []
         Root:
           rid: 4590478839244391282
-        m_VersionTimestamp: 639323648171766791
+        m_VersionTimestamp: 639324274997628501
     - rid: 7422613943478386689
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -1940,7 +1940,7 @@ MonoBehaviour:
   - rid: 4590478838592701239
   - rid: 4590478838639362455
   - rid: 4590478839244390713
-  m_VersionTimestamp: 639323648171766791
+  m_VersionTimestamp: 639324274997628501
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: -9203525369250382568}
   m_RuntimeGraph: {fileID: -8938550110359300566}
@@ -2481,7 +2481,7 @@ MonoBehaviour:
     - rid: 4590478836738031826
       type: {class: SequenceNodeModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
       data:
-        Position: {x: 1326.4666, y: 935.47815}
+        Position: {x: 1124.7087, y: 931.12366}
         ID:
           m_Value0: 5905981491168082447
           m_Value1: 3008304963676940042
@@ -2691,7 +2691,7 @@ MonoBehaviour:
     - rid: 4590478836993098034
       type: {class: ConditionalGuardNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: -776.7333, y: 1187.0781}
+        Position: {x: -664.96906, y: 1171.4286}
         ID:
           m_Value0: 2175042823586902976
           m_Value1: 8015058493103633942
@@ -2818,7 +2818,7 @@ MonoBehaviour:
     - rid: 4590478836993098355
       type: {class: ConditionalGuardNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: -417.13333, y: 1187.0781}
+        Position: {x: -401.16678, y: 1171.4286}
         ID:
           m_Value0: 10685211912538621565
           m_Value1: 7061626398343019559
@@ -2946,7 +2946,7 @@ MonoBehaviour:
     - rid: 4590478836993098650
       type: {class: ConditionalGuardNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 33.666656, y: 1187.0781}
+        Position: {x: 49.63321, y: 1171.4286}
         ID:
           m_Value0: 5030004148174546706
           m_Value1: 4954770921941888339
@@ -3074,7 +3074,7 @@ MonoBehaviour:
     - rid: 4590478837217231282
       type: {class: ConditionalGuardNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 484.46664, y: 1187.0781}
+        Position: {x: 500.4332, y: 1171.4286}
         ID:
           m_Value0: 15582125191931040243
           m_Value1: 8675116248499230980
@@ -3202,7 +3202,7 @@ MonoBehaviour:
     - rid: 4590478837217231530
       type: {class: ConditionalGuardNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 935.2666, y: 1187.0781}
+        Position: {x: 951.23315, y: 1171.4286}
         ID:
           m_Value0: 6504195438412885140
           m_Value1: 6126165474370767491
@@ -3330,7 +3330,7 @@ MonoBehaviour:
     - rid: 4590478837247902297
       type: {class: CompositeNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 1636.4666, y: 740.2782}
+        Position: {x: 1408.5822, y: 738.8267}
         ID:
           m_Value0: 16848532125121575313
           m_Value1: 6398222991617961106
@@ -3368,7 +3368,7 @@ MonoBehaviour:
     - rid: 4590478837306360526
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: -417.13333, y: 1294.6781}
+        Position: {x: -401.16678, y: 1279.0286}
         ID:
           m_Value0: 8315796065296798319
           m_Value1: 15025704457094490728
@@ -3586,7 +3586,7 @@ MonoBehaviour:
     - rid: 4590478838458482815
       type: {class: SequenceNodeModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
       data:
-        Position: {x: 935.2666, y: 1294.6781}
+        Position: {x: 951.23315, y: 1279.0286}
         ID:
           m_Value0: 15119639685710582407
           m_Value1: 441154036282947240
@@ -3709,7 +3709,7 @@ MonoBehaviour:
     - rid: 4590478838458483323
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: -417.13333, y: 1546.2781}
+        Position: {x: -401.16678, y: 1530.6285}
         ID:
           m_Value0: 16438426636583372874
           m_Value1: 2343747544291364862
@@ -3836,7 +3836,7 @@ MonoBehaviour:
     - rid: 4590478838592700425
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 33.666656, y: 1546.2781}
+        Position: {x: 49.63321, y: 1530.6285}
         ID:
           m_Value0: 18219729093872259333
           m_Value1: 9251541698548158818
@@ -4054,7 +4054,7 @@ MonoBehaviour:
     - rid: 4590478838592700557
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 33.666656, y: 1633.878}
+        Position: {x: 49.63321, y: 1618.2285}
         ID:
           m_Value0: 16430865896567071469
           m_Value1: 13390225979334559189
@@ -4201,7 +4201,7 @@ MonoBehaviour:
     - rid: 4590478838592700679
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 484.46664, y: 1294.6781}
+        Position: {x: 500.4332, y: 1279.0286}
         ID:
           m_Value0: 948765657488969631
           m_Value1: 18341724387205085431
@@ -4399,7 +4399,7 @@ MonoBehaviour:
     - rid: 4590478838592700883
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 484.46664, y: 1546.2781}
+        Position: {x: 500.4332, y: 1530.6285}
         ID:
           m_Value0: 12329779353300592942
           m_Value1: 16795918723614881789
@@ -4603,7 +4603,7 @@ MonoBehaviour:
     - rid: 4590478838592701238
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 935.2666, y: 1546.2781}
+        Position: {x: 951.23315, y: 1530.6285}
         ID:
           m_Value0: 7166962446586561551
           m_Value1: 7330440445876959036
@@ -4629,7 +4629,7 @@ MonoBehaviour:
     - rid: 4590478838592701239
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 935.2666, y: 1633.878}
+        Position: {x: 951.23315, y: 1618.2285}
         ID:
           m_Value0: 13722892891567767850
           m_Value1: 12503589970446366957
@@ -4918,7 +4918,7 @@ MonoBehaviour:
     - rid: 4590478838639362455
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 1636.4666, y: 935.47815}
+        Position: {x: 1408.582, y: 917.2267}
         ID:
           m_Value0: 10148857623006789207
           m_Value1: 10276482782034688903
@@ -4985,7 +4985,7 @@ MonoBehaviour:
     - rid: 4590478839244390713
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: -1059.5333, y: 935.47815}
+        Position: {x: -699.56165, y: 932.57513}
         ID:
           m_Value0: 8596531392940311737
           m_Value1: 6335759369102921440
@@ -5693,7 +5693,7 @@ MonoBehaviour:
     - rid: 7422613943478387075
       type: {class: SetValueNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 1636.4666, y: 847.8782}
+        Position: {x: 1408.582, y: 829.6267}
         ID:
           m_Value0: 1690212251336588117
           m_Value1: 15752787021938954854
@@ -5887,7 +5887,7 @@ MonoBehaviour:
     - rid: 7422613943478387143
       type: {class: CompositeNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 124.86664, y: 935.47815}
+        Position: {x: 140.83311, y: 1080.6285}
         ID:
           m_Value0: 16729845677210419410
           m_Value1: 799017869706943374
@@ -7248,7 +7248,7 @@ MonoBehaviour:
     - rid: 7422614029924565870
       type: {class: SequenceNodeModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
       data:
-        Position: {x: 33.666656, y: 1294.6781}
+        Position: {x: 49.63321, y: 1279.0286}
         ID:
           m_Value0: 6656925410517084758
           m_Value1: 15586505125645228338
@@ -7645,25 +7645,25 @@ MonoBehaviour:
     m_Value1: 8113959923327203867
   m_Variables:
   - rid: 7422613943478386696
-  - rid: 7422613943478386797
-  - rid: 7422613943478386908
-  - rid: 7422613943478387110
   - rid: 7422613943478387331
   - rid: 7422613943478387357
-  - rid: 7422614028499550208
-  - rid: 7422614028930515442
   - rid: 7422614029924565139
   - rid: 7422614029924565442
   - rid: 7422614029924565524
+  - rid: 4590478814335468277
+  - rid: 7422613943478386797
+  - rid: 7422614028930515442
+  - rid: 4590478837306360310
+  - rid: 7422613943478386908
+  - rid: 7422614028499550208
+  - rid: 7422613943478387110
   - rid: 7422614029924565894
   - rid: 7422614029924565964
-  - rid: 4590478814335468277
   - rid: 4590478836738031616
   - rid: 4590478836993098130
   - rid: 4590478837217230929
   - rid: 4590478837217231051
-  - rid: 4590478837306360310
-  m_VersionTimestamp: 639323647879744396
+  m_VersionTimestamp: 639324276666731157
   m_CommandBuffer:
     m_Commands: []
   m_RuntimeBlackboardAsset: {fileID: 512979661467565193}
